@@ -803,17 +803,6 @@
     "published_at": "2026-11-27T00:19:24+00:00"
   },
   {
-    "id": "rss-6053a91d74249025",
-    "title": "Mexican president blasts DEA over tip lines, accusing it of not fighting fentanyl enough inside US - AP News",
-    "summary": "Mexican president blasts DEA over tip lines, accusing it of not fighting fentanyl enough inside US AP News",
-    "image_url": null,
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRmt2ZGhhd0V4aDVhQmk5QU96b3k4bEpCU2FYalRyWmd0WU82UHBEMjI3M255R1JHQk56bm1qRi1hOWRHaXc3Ny1jalZRYUpYQ1JROXlIczRvTGpweHhqM0ZlM3R6QnVvR2tSRlVaTU83VHFkd3NlSlMtbWNCZzdMQWhDdlRVOFJhQ01EYlo4b1lacG9ydnd0ZGpLN3VsbFE?oc=5",
-    "source": "Associated Press (AP)",
-    "country": "Mexico",
-    "category": "Politics",
-    "published_at": "2026-11-26T23:53:00+00:00"
-  },
-  {
     "id": "rss-89e1748adb0a0774",
     "title": "Bradesco chairman Trabuco agrees to become Brazil's finance minister - Reuters",
     "summary": "Bradesco chairman Trabuco agrees to become Brazil's finance minister Reuters",
@@ -889,6 +878,17 @@
     "country": "Canada",
     "category": "Business",
     "published_at": "2026-11-26T21:52:39+00:00"
+  },
+  {
+    "id": "rss-6053a91d74249025",
+    "title": "Mexican president blasts DEA over tip lines, accusing it of not fighting fentanyl enough inside US - AP News",
+    "summary": "Mexican president blasts DEA over tip lines, accusing it of not fighting fentanyl enough inside US AP News",
+    "image_url": null,
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRmt2ZGhhd0V4aDVhQmk5QU96b3k4bEpCU2FYalRyWmd0WU82UHBEMjI3M255R1JHQk56bm1qRi1hOWRHaXc3Ny1jalZRYUpYQ1JROXlIczRvTGpweHhqM0ZlM3R6QnVvR2tSRlVaTU83VHFkd3NlSlMtbWNCZzdMQWhDdlRVOFJhQ01EYlo4b1lacG9ydnd0ZGpLN3VsbFE?oc=5",
+    "source": "Associated Press (AP)",
+    "country": "Mexico",
+    "category": "Politics",
+    "published_at": "2026-11-26T19:17:36+00:00"
   },
   {
     "id": "rss-c15f708749ed67a6",
@@ -1034,15 +1034,15 @@
     "published_at": "2026-11-26T12:19:10+00:00"
   },
   {
-    "id": "rss-2e587bcac22185c1",
-    "title": "French far-right leader Bardella faces fresh antisemitism accusations in media reports - Reuters",
-    "summary": "French far-right leader Bardella faces fresh antisemitism accusations in media reports Reuters",
+    "id": "rss-4872b4b2adabe519",
+    "title": "Netherlands will ask Washington not to enforce MATCH Act, minister says - Reuters",
+    "summary": "Netherlands will ask Washington not to enforce MATCH Act, minister says Reuters",
     "image_url": null,
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdHZNZk1JMGFzTWozOS1fenA5VWVHci1LeHl5Y0p0ZzVmZ0tNekRmeXczZldtM0tHd0VmbXBtRHRoQVY1ODlzUGhNUkU4LUk1emQ4VEFhQ2k2aTlkblZtZ3JtVGd6akc0MnBYcThoVWxsVWdiWHVOOXZ4NmxXaHZDX29rTUtrZHVzYU80OTc1N0VRemRKVzF0TXBQbFl2QWF2SnI4RGtyNmpHQVV3cmVvTzl6RGVHeW5kaWtjVzNpZVk5cFdCUnhid3YxZlNwTjA?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTGdjRUN5YTg3WHZsaVA3dk9EVHB3TzkybFUwc2cyS29EOTBueVZIVjhUOFlqZzl6T2xpNER5aW53a2plOWdIaG1icGNfQWUxd01yVjJ5Vm10dVR4QTNGb1VoQS11SWRhNlJJb3ZoQmtrVGZMcUlxWjhjYXpjNmVBNV9kdGdhZnJMTW9vd3lqV2ZPUnFGN0tUczEtTTk5TVBWbWl3?oc=5",
     "source": "Reuters",
-    "country": "France",
+    "country": "United States",
     "category": "World News",
-    "published_at": "2026-11-26T09:59:43+00:00"
+    "published_at": "2026-11-26T11:32:00+00:00"
   },
   {
     "id": "rss-a1bab6feb4270887",
@@ -1122,6 +1122,17 @@
     "published_at": "2026-11-26T01:39:00+00:00"
   },
   {
+    "id": "rss-117800824cfbdca8",
+    "title": "A man in Boston won $1 million in the lottery. Then ICE arrested him - CNN",
+    "summary": "A man in Boston won $1 million in the lottery. Then ICE arrested him CNN",
+    "image_url": null,
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xRjhsYWY2Qmp5bFRsbURMR1M4UkZsU1gwUDg0aHdpWTRva2VaRkFtQ1lLeVNWZG80LTlNc3BQVmhTWkdqM0JTNTRPeTFTRVpWNEFES3VXeHVMZHU5NE8yaS16aXI4b0NVUnlxdjg1VXQ?oc=5",
+    "source": "CNN",
+    "country": "United States",
+    "category": "Crime",
+    "published_at": "2026-11-26T00:18:00+00:00"
+  },
+  {
     "id": "rss-f76d15861c90eb15",
     "title": "Australia's Flight Centre probes data breach in third-party system - Reuters",
     "summary": "Australia's Flight Centre probes data breach in third-party system Reuters",
@@ -1177,17 +1188,6 @@
     "published_at": "2026-11-25T19:33:00+00:00"
   },
   {
-    "id": "rss-d70c6e6e02637877",
-    "title": "UTEP Miners and the Eastern Michigan Eagles play in Puerto Aventuras, Mexico - AP News",
-    "summary": "UTEP Miners and the Eastern Michigan Eagles play in Puerto Aventuras, Mexico AP News",
-    "image_url": null,
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPR19SdG5veTBxX1UwcnY0cHNCa0NwUGdCV0R4RmJUMVAwYmxQa3Q4T3VlWmt0WVdnRlBqUzR3ODJ2NVUxblpxVVo1dnRnMHZSRmVjTlRvZmJVaXZ3MDM3R0ZqYmNuMWxPd2prWDl4QXo4UUExekUyU3p3OU5KcjF6VUwzY1lOVEQ1NmY1QTFWcXpwWHVQMnJxRzBHZ1VZUkFQV29tWmVSNjBKeldobGFTQlctZWltaEFKVmg0RU5EYklEN1B5YU1oMWZQOHQ0NVU1M3d1dnB5bVo4QQ?oc=5",
-    "source": "Associated Press (AP)",
-    "country": "Mexico",
-    "category": "World News",
-    "published_at": "2026-11-25T19:23:00+00:00"
-  },
-  {
     "id": "rss-ba42b95f3ce8ed27",
     "title": "Former Brazil finance chief unlikely to join Lula's new cabinet, sources say - Reuters",
     "summary": "Former Brazil finance chief unlikely to join Lula's new cabinet, sources say Reuters",
@@ -1232,15 +1232,15 @@
     "published_at": "2026-11-25T17:16:00+00:00"
   },
   {
-    "id": "rss-320e030f1b32ed60",
-    "title": "Intelligence sharing offers a path to easing US-Mexico tensions, experts say - AP News",
-    "summary": "Intelligence sharing offers a path to easing US-Mexico tensions, experts say AP News",
+    "id": "rss-be6f7f69aed2fcfa",
+    "title": "British woman drugged and raped by husband didn’t initially believe police, court hears - CNN",
+    "summary": "British woman drugged and raped by husband didn’t initially believe police, court hears CNN",
     "image_url": null,
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYXBzdXFWNDR6R1FLYlFLWVJvcnlIVC1yX2lFUDExWWo2VG4wYlBMWENSVU1iSUxPb2JwUTFzQ3JRSjJFM1pBQm1TVjNhek9PYWxaaXNFTlhSOVl6ODgyek1Jbnh1RUZScVFZSjRNR2ZaREsyQjhkbTltOVRxTkE0ZEhMc3V6el9NSS1KWnA4YnJIdG5obk5aNGQxNU5Ham1KOUNBWVBiTFNQRWpQa1pGdUY5M3NmUzR5YTlraU44cnA?oc=5",
-    "source": "Associated Press (AP)",
-    "country": "Mexico",
-    "category": "World News",
-    "published_at": "2026-11-25T15:20:57+00:00"
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMGFjSTlyaUlyajBNV0RjbEZmYzI5NjJFbHB1YnhwV1dBdzZmcUZ4c2pJaGl4Ymhjc3NhNTFDUlpqNzBwTXM4NnFsWk1JZnEtODgtZG9FeGpZYjZZR1gyVkw1MURNOUFwSE9KWDQ4MkhURGNySE04cmNCX1BOXzJUQkhHY1hfNEdNTDhTSVJn?oc=5",
+    "source": "CNN",
+    "country": "United Kingdom",
+    "category": "Crime",
+    "published_at": "2026-11-25T17:06:18+00:00"
   },
   {
     "id": "rss-a0aa87f497229124",
@@ -1251,7 +1251,29 @@
     "source": "Reuters",
     "country": "New Zealand",
     "category": "World News",
-    "published_at": "2026-11-25T14:33:43+00:00"
+    "published_at": "2026-11-25T16:06:25+00:00"
+  },
+  {
+    "id": "rss-957fb31b7a43bd44",
+    "title": "Ex-England soccer player Sterling spared immediate jail sentence for dangerous driving - Reuters",
+    "summary": "Ex-England soccer player Sterling spared immediate jail sentence for dangerous driving Reuters",
+    "image_url": null,
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYTNVUUNiT0VOZDFaLW9yZEFRU2NwdjZvV0pKWDZrVVNBUm9ZS28wd09xQjhCMlBsajZlUVR3MG9tdE9la2pSV2Ftd2h4emt4NzI5T3NZZFFiSHV1bU9HUUFMR3Ntb3l1RW8yUkIyWlJJSEw4Z2VvTWR4d1pIaDZ4QndaWVVmQmxhTTVEcTB2U2tvcGhSSm9tZ3Fjd19FNlFwYkx1WkdrSEtfQWR6ZGJaTUZOQkMzUDJrT1kw?oc=5",
+    "source": "Reuters",
+    "country": "United Kingdom",
+    "category": "Sports",
+    "published_at": "2026-11-25T15:42:09+00:00"
+  },
+  {
+    "id": "rss-320e030f1b32ed60",
+    "title": "Intelligence sharing offers a path to easing US-Mexico tensions, experts say - AP News",
+    "summary": "Intelligence sharing offers a path to easing US-Mexico tensions, experts say AP News",
+    "image_url": null,
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYXBzdXFWNDR6R1FLYlFLWVJvcnlIVC1yX2lFUDExWWo2VG4wYlBMWENSVU1iSUxPb2JwUTFzQ3JRSjJFM1pBQm1TVjNhek9PYWxaaXNFTlhSOVl6ODgyek1Jbnh1RUZScVFZSjRNR2ZaREsyQjhkbTltOVRxTkE0ZEhMc3V6el9NSS1KWnA4YnJIdG5obk5aNGQxNU5Ham1KOUNBWVBiTFNQRWpQa1pGdUY5M3NmUzR5YTlraU44cnA?oc=5",
+    "source": "Associated Press (AP)",
+    "country": "Mexico",
+    "category": "World News",
+    "published_at": "2026-11-25T15:20:57+00:00"
   },
   {
     "id": "rss-169603116bdaacc0",
@@ -1351,17 +1373,6 @@
     "country": "Australia",
     "category": "Sports",
     "published_at": "2026-11-25T02:21:00+00:00"
-  },
-  {
-    "id": "rss-4e18308fce68e976",
-    "title": "Egg-ceptional! Chefs compete in France's egg mayo world championship - Reuters",
-    "summary": "Egg-ceptional! Chefs compete in France's egg mayo world championship Reuters",
-    "image_url": null,
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85WnBqTFY2MUZ4UGFoN056Q3pGdkN1S1o3eEJPYkpvVkFHeWlRclRSX3Fqd08yWGFYSm9uOTY3ZThsX3VBNG16OW4zd2JjbGE3cFcxdDBiNjkydXFraTlTaWQwZ013X0oteHNScWtMWkVVUUJj?oc=5",
-    "source": "Reuters",
-    "country": "France",
-    "category": "World News",
-    "published_at": "2026-11-25T01:30:00+00:00"
   },
   {
     "id": "rss-476ef6a9583763a5",
@@ -1606,6 +1617,17 @@
     "published_at": "2026-11-24T13:08:09+00:00"
   },
   {
+    "id": "rss-b163fb8a821a1aca",
+    "title": "The CDC stays quiet on flu as an early season catches many Americans off-guard - CNN",
+    "summary": "The CDC stays quiet on flu as an early season catches many Americans off-guard CNN",
+    "image_url": null,
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaSDVQX2tUa2Z5ZHcwRV8ycmZ1dWMxSWoyZ19fbW9iVnNPNG1XWTdqS0Z4OVZ3Mm9VS01yTW9uZTJMb2h4blBUbGl5aFg0eG9WalV2bGQ5cWNyMGw2UUhpWW4tcFZXRkxaVWRsQUJ3?oc=5",
+    "source": "CNN",
+    "country": "United States",
+    "category": "World News",
+    "published_at": "2026-11-24T12:01:19+00:00"
+  },
+  {
     "id": "rss-1841b2589c450a99",
     "title": "Donald, Salt power England to crushing win over Australia - Reuters",
     "summary": "Donald, Salt power England to crushing win over Australia Reuters",
@@ -1705,6 +1727,17 @@
     "published_at": "2026-11-24T02:24:00+00:00"
   },
   {
+    "id": "rss-e6365026327ffb9b",
+    "title": "Two Americans jailed for life by Caribbean court over murder of Canadian entrepreneur, media report - Reuters",
+    "summary": "Two Americans jailed for life by Caribbean court over murder of Canadian entrepreneur, media report Reuters",
+    "image_url": null,
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcF85NzM5czJFUVVqQUVsa01TbjlhWGFyLU1lUFUyRlBiamJhV2VQRGdfZXo0VW40dHpMTFZMZTZVdmp0dmFNVWxTazM1aVZhOGZ4alpoRHlZWkxnWnVyTTJhYno2LWllZ3NxMTJRX1RfUVMwX1dsSDJYWlF4dlM4TXJDcncxdWlULXduM1dwNXY3c0llbFUzTGhkOUwyNWI4MUcySnMtVExZMkwyOUNSckFwQzdfZjB1Z2VzYmh5dWZfUUhVTnZkZ25GZw?oc=5",
+    "source": "Reuters",
+    "country": "Canada",
+    "category": "Crime",
+    "published_at": "2026-11-24T02:13:05+00:00"
+  },
+  {
     "id": "rss-fc39d10071a96d0b",
     "title": "New Zealand lose Tickner to hamstring injury for second India test - Reuters",
     "summary": "New Zealand lose Tickner to hamstring injury for second India test Reuters",
@@ -1714,6 +1747,17 @@
     "country": "New Zealand",
     "category": "World News",
     "published_at": "2026-11-24T00:02:00+00:00"
+  },
+  {
+    "id": "rss-c722a361c97d57ca",
+    "title": "Chinese neuroscientist at Princeton is held by ICE after detention at Washington airport - AP News",
+    "summary": "Chinese neuroscientist at Princeton is held by ICE after detention at Washington airport AP News",
+    "image_url": null,
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObVdMZDlteGtHYVhFZERUMlRkNEFRM2pVcHJzRzVsTzFrMlVyenFzQ2JXeVl0dTBOVlZFYzNkMU83Z25iTXN0S3c3V0ZjNEoxV3dscE05M2hPaEk0V18wZm54MWxWUUtFY1p6d19yZktaS25KTFBTNHBtb0VXWWczZGJuUFRQbXVUaDJvUDZLbzFMOEQyZ0k5dHoyQ2VqTEFjVFphQ0tvQQ?oc=5",
+    "source": "Associated Press (AP)",
+    "country": "United States",
+    "category": "World News",
+    "published_at": "2026-11-23T23:27:00+00:00"
   },
   {
     "id": "rss-c0ba9ad412b8e7c4",
@@ -2112,6 +2156,17 @@
     "published_at": "2026-11-23T05:28:00+00:00"
   },
   {
+    "id": "rss-17297d8abf3e53a4",
+    "title": "How suspected Chinese agents are trying to dupe Americans with fake listings on job platforms - CNN",
+    "summary": "How suspected Chinese agents are trying to dupe Americans with fake listings on job platforms CNN",
+    "image_url": null,
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRTNIVkZ5b3VWeFU2VHV2S1czSHQ2SzFxQ29YejBfV2psaXo4Zm96ejFxZHVHUlEtQlJRM01Gd1NkU1NwbXVWZUxvbURlV2xtVFVTMGdEdWx5MUJmN0V6OHdjbm9tcUkydFE0VXZsZy0tc08yeERlYWJ0cUJ4TUJCMUlBVXVNU1ZQeHdv?oc=5",
+    "source": "CNN",
+    "country": "United States",
+    "category": "World News",
+    "published_at": "2026-11-23T05:01:15+00:00"
+  },
+  {
     "id": "rss-a3419758e72f229b",
     "title": "Brock Purdy, 49ers overwhelm Vikings' defense in Mexico City - Reuters",
     "summary": "Brock Purdy, 49ers overwhelm Vikings' defense in Mexico City Reuters",
@@ -2121,17 +2176,6 @@
     "country": "Mexico",
     "category": "World News",
     "published_at": "2026-11-23T04:52:08+00:00"
-  },
-  {
-    "id": "rss-1e6d2aa06424af10",
-    "title": "Beloved Australian music promoter Molly Meldrum dies aged 83 - Reuters",
-    "summary": "Beloved Australian music promoter Molly Meldrum dies aged 83 Reuters",
-    "image_url": null,
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQnhhemw1S1lsUUFoYnp6cXp2SklxSFVZSkFsZVRXUWZCZ3FyV0JXNFFUdi1qN0k0cHdraWNqVXRjOVlSX3Y0R2FPTDR3Y2ZvSFMxMGJ3RTI3ZUsxdHplQkZhd3ItODhfOVZpUEtScVdGUldUdFRRUWRXV3BGMXdOdDBaend0bnZ1YWpLSENJOWRZX0VzTjBvMGVwZl9EVWxnMG1lWTU5V2xILWF2YkM5RGwxQmczdnllN1ZN?oc=5",
-    "source": "Reuters",
-    "country": "Australia",
-    "category": "Music",
-    "published_at": "2026-11-23T03:17:00+00:00"
   },
   {
     "id": "rss-145a0ff8159caea8",
