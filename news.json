@@ -11,17 +11,6 @@
     "published_at": "2026-12-05T02:55:00+00:00"
   },
   {
-    "id": "rss-60b3528cf8f4483d",
-    "title": "Australia's southeast faces high bushfire risk in heatwave - Reuters",
-    "summary": "Australia's southeast faces high bushfire risk in heatwave Reuters",
-    "image_url": null,
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONi1hVkFiYnZYdGp1bHI0SkxLNHJ3ZEl4aUltRklIcWZGQnk0eHRTUV9MYTF3V1l6dWt3SE0wY2Q1WmZJdHFKaEVsRWNtbVkwejFadlVKRXhPZEpuc2pWcHV1aHdXYVIxWW01WnRNeENJRGVXYXpNWU9McC1xaEtNdkRURWg4dUMzRXRyZmVyOTZKOXpEOU9STmtfLUVOZXVwNVN1aFI5WWRRUDRadWRVSw?oc=5",
-    "source": "Reuters",
-    "country": "Australia",
-    "category": "World News",
-    "published_at": "2026-12-05T02:39:44+00:00"
-  },
-  {
     "id": "rss-6465782b482a30ab",
     "title": "Trump signs orders renaming California forest, peak after John Wayne airport dispute - Reuters",
     "summary": "Trump signs orders renaming California forest, peak after John Wayne airport dispute Reuters",
@@ -42,17 +31,6 @@
     "country": "United States",
     "category": "Celebrity",
     "published_at": "2026-12-04T23:18:50+00:00"
-  },
-  {
-    "id": "rss-b2cc2961f0ab9494",
-    "title": "Questerre Energy Corp (Canada) (QEC.TO) | Stock Price & Latest News - Reuters",
-    "summary": "Questerre Energy Corp (Canada) (QEC.TO) | Stock Price & Latest News Reuters",
-    "image_url": null,
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CYTBxNjhDU3NhYzgwa0tMNHNHaHE4NTNSWk16b2VjUENqMkdiNnVaZVlueDhwMjJ1dkpDWEpDbl9fM1MwS3RtWVgyWjRkUWNKbTd6T0p5T3FOOEFtamFxS0gxWE1qQWlUdW50QkpB?oc=5",
-    "source": "Reuters",
-    "country": "Canada",
-    "category": "Business",
-    "published_at": "2026-12-04T22:12:12+00:00"
   },
   {
     "id": "rss-0bb799718941fb2a",
@@ -99,6 +77,17 @@
     "published_at": "2026-12-04T19:40:00+00:00"
   },
   {
+    "id": "rss-40e876d84f0d5780",
+    "title": "Brazil's trade surplus rises 33% as higher oil prices boost exports - Reuters",
+    "summary": "Brazil's trade surplus rises 33% as higher oil prices boost exports Reuters",
+    "image_url": null,
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOUtvY1BDS000WFoyZ2dONVZKamxjUUMwRUl5YWRUTTE5M3Z5SlZJaldvM1RPMVM2T0gwVmFPUWtxNGlMMWUzY3hmNEFocDBKdnVkZi1SZElpZUdBSmZoUEVwTUowUG1PajFxTVRfckwtdzFUYVJ6NmZPOW1uTV84SUIzQTFkWGkwMmVhZnB5S3FtR2I2Z0dmSVZmZ2hWU2VCNlRNRFEyNHhRVkE1UGtqckJqOA?oc=5",
+    "source": "Reuters",
+    "country": "Brazil",
+    "category": "World News",
+    "published_at": "2026-12-04T18:42:19+00:00"
+  },
+  {
     "id": "rss-6947a81264aecffa",
     "title": "Russia complains to UK and France over alleged Macron-Burnham transcript branded as a fake - AP News",
     "summary": "Russia complains to UK and France over alleged Macron-Burnham transcript branded as a fake AP News",
@@ -108,6 +97,17 @@
     "country": "France",
     "category": "World News",
     "published_at": "2026-12-04T17:50:00+00:00"
+  },
+  {
+    "id": "rss-5f910e6529dbd3ec",
+    "title": "The Toronto-Dominion Bank (TD.Z) | Stock Price & Latest News - Reuters",
+    "summary": "The Toronto-Dominion Bank (TD.Z) | Stock Price & Latest News Reuters",
+    "image_url": null,
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05cko3WnVjQkNOeS1yUDh1T1hnc245WFJ6a3FncDRJLW5udjlCcFU1RXNuM0hXWklucGNacEluOF9RNE5LME9IMUc2SUxUN1pocmpkc3E1R05KRmVXamZVTXdQZnZjQ180b0xv?oc=5",
+    "source": "Reuters",
+    "country": "Canada",
+    "category": "Business",
+    "published_at": "2026-12-04T17:41:40+00:00"
   },
   {
     "id": "rss-05fd480302809dbd",
@@ -141,6 +141,17 @@
     "country": "France",
     "category": "World News",
     "published_at": "2026-12-04T17:18:15+00:00"
+  },
+  {
+    "id": "rss-8c1dec91997970ae",
+    "title": "Australian supermarket Woolworths misled consumers over discounts, court finds - Reuters",
+    "summary": "Australian supermarket Woolworths misled consumers over discounts, court finds Reuters",
+    "image_url": null,
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRFpqRmxnRUVIY2NtdGp6S09kMWJvWWd1MkJaWmtDVU5DZlpCankyS0RfWEEwVndMdjktYkxKVlBiS2kzdXR0MzJUbzQyNk5YeGZPSlNVSE9zMEpyV3Q1c0E3eDhoT1lpNHpMUHU3WG1sQmFmTzFMTUk4RGMtZkIwbHpjdjRvM29OeVlGOWlOUTUwclpKTkdMYVFVbGw0dDlOSlR0T2YwcVRTZXhRWTY4QjZGU0VwMlphWVdkV3dpWEoxeGlCVEpyZkNB?oc=5",
+    "source": "Reuters",
+    "country": "Australia",
+    "category": "Business",
+    "published_at": "2026-12-04T16:40:35+00:00"
   },
   {
     "id": "rss-5e40554eb63f5a9a",
@@ -264,6 +275,17 @@
     "published_at": "2026-12-04T14:01:37+00:00"
   },
   {
+    "id": "rss-b77bd62c9667650f",
+    "title": "EXCLUSIVE: Pernod accuses India of breaching UK trade pact as Britain criticises Scotch tariffs - Reuters",
+    "summary": "EXCLUSIVE: Pernod accuses India of breaching UK trade pact as Britain criticises Scotch tariffs Reuters",
+    "image_url": null,
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNm1xT0tkeTZQOTlDRWhJcVFQbUV0dl9sN0luODlielJya0V6UlBhODZSbVdWdTczTzJrMXFWSVgtSzZsTkRhUF9uQWZzU2lGQ0w3OGVqZUI5TUhFWmNpUkJadEJMTERTdXJSZjRkSkhfNEtiblU2NVUzWUp0bnJWRDFrUHFadmVscVpFMmxyWkpQYkRQcU1nTWUtTmJmNnc2S2JXOGdITmFfZGRrUjdwSFRLeXk0eFdTNUd0dkpCS2ZFSWRH?oc=5",
+    "source": "Reuters",
+    "country": "United Kingdom",
+    "category": "World News",
+    "published_at": "2026-12-04T10:48:10+00:00"
+  },
+  {
     "id": "rss-b90f62cc66f08885",
     "title": "National Bank of Canada's quarterly profit jumps on domestic banking strength - Reuters",
     "summary": "National Bank of Canada's quarterly profit jumps on domestic banking strength Reuters",
@@ -297,15 +319,15 @@
     "published_at": "2026-12-04T08:24:21+00:00"
   },
   {
-    "id": "rss-e1504cc83b138bac",
-    "title": "Nearly 30 million Americans were uninsured in first half of 2026, preliminary data shows - Reuters",
-    "summary": "Nearly 30 million Americans were uninsured in first half of 2026, preliminary data shows Reuters",
+    "id": "rss-3e8bb2f962a8b7e1",
+    "title": "Bombardier workers in Montreal reject wage deal, to start refusing overtime - Reuters",
+    "summary": "Bombardier workers in Montreal reject wage deal, to start refusing overtime Reuters",
     "image_url": null,
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORG5JdHo0N281cUlZeXhjNG5GeTU4NzdvOTZyYWlQS0pVRkVGWlpPajFhZjM2bmIzOFRNcE1aQzVWM2V3LU50MDQ2TzNaTDEyTS12ejZjMTdLUUZuSG5wX3RyU1JSZzh0M2tfZ1Z3dk14bHJ5YWpCMVVpR3hhSjdfaVRPUkZITkhYRlN0T2ZkMmptVE5JLWtPOUtYZVZ4cW5BUnVHZmc5b09aTnlWeUg1d3FFeVZ0dVBBSFk0MDNoYlgtdEJ4QlFZ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNd1BFVTc1eU5MdElqeDJPVTNwNW95a0hEemVvNTFLWGJpNXB1YThWTF8zN1FVOUFiQ2tuQWVTR2VKX1VhMUlhczVRZlBydXhmaUVHWldPYmliN0phemJFbExoZU85d0ZlWnRUbko4c0l4NEdOcVlWSjM4Y0JTYXhiVHFXWExVZ3gySXNzR2Q3NlJYNDNNRU55dFRySU5jRkJWMHgzczF6WW9WR1JfdUJnOU5jZDRTVXhEcl9CQ2tKWmY4c2ZFUkdySk1BNE9rR1U0alE?oc=5",
     "source": "Reuters",
-    "country": "United States",
-    "category": "World News",
-    "published_at": "2026-12-04T05:03:00+00:00"
+    "country": "Canada",
+    "category": "Celebrity",
+    "published_at": "2026-12-04T02:45:45+00:00"
   },
   {
     "id": "rss-28d7adb38f00e9cd",
@@ -328,28 +350,6 @@
     "country": "Australia",
     "category": "World News",
     "published_at": "2026-12-04T01:08:09+00:00"
-  },
-  {
-    "id": "rss-3e8bb2f962a8b7e1",
-    "title": "Bombardier workers in Montreal reject wage deal, to start refusing overtime - Reuters",
-    "summary": "Bombardier workers in Montreal reject wage deal, to start refusing overtime Reuters",
-    "image_url": null,
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNd1BFVTc1eU5MdElqeDJPVTNwNW95a0hEemVvNTFLWGJpNXB1YThWTF8zN1FVOUFiQ2tuQWVTR2VKX1VhMUlhczVRZlBydXhmaUVHWldPYmliN0phemJFbExoZU85d0ZlWnRUbko4c0l4NEdOcVlWSjM4Y0JTYXhiVHFXWExVZ3gySXNzR2Q3NlJYNDNNRU55dFRySU5jRkJWMHgzczF6WW9WR1JfdUJnOU5jZDRTVXhEcl9CQ2tKWmY4c2ZFUkdySk1BNE9rR1U0alE?oc=5",
-    "source": "Reuters",
-    "country": "Canada",
-    "category": "Celebrity",
-    "published_at": "2026-12-04T01:01:00+00:00"
-  },
-  {
-    "id": "rss-8c1dec91997970ae",
-    "title": "Australian supermarket Woolworths misled consumers over discounts, court finds - Reuters",
-    "summary": "Australian supermarket Woolworths misled consumers over discounts, court finds Reuters",
-    "image_url": null,
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRFpqRmxnRUVIY2NtdGp6S09kMWJvWWd1MkJaWmtDVU5DZlpCankyS0RfWEEwVndMdjktYkxKVlBiS2kzdXR0MzJUbzQyNk5YeGZPSlNVSE9zMEpyV3Q1c0E3eDhoT1lpNHpMUHU3WG1sQmFmTzFMTUk4RGMtZkIwbHpjdjRvM29OeVlGOWlOUTUwclpKTkdMYVFVbGw0dDlOSlR0T2YwcVRTZXhRWTY4QjZGU0VwMlphWVdkV3dpWEoxeGlCVEpyZkNB?oc=5",
-    "source": "Reuters",
-    "country": "Australia",
-    "category": "Business",
-    "published_at": "2026-12-04T00:47:00+00:00"
   },
   {
     "id": "rss-de56c13006fd8354",
@@ -394,17 +394,6 @@
     "country": "Mexico",
     "category": "Crime",
     "published_at": "2026-12-03T22:42:45+00:00"
-  },
-  {
-    "id": "rss-02be327558fa70c7",
-    "title": "Brazil's Lula says he never included health, education costs under general spending cap - Reuters",
-    "summary": "Brazil's Lula says he never included health, education costs under general spending cap Reuters",
-    "image_url": null,
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZktoZXdvUm5lV1ZmVTV0S1RnRjd5Z2lYWTB6ZldJS3E2UXpVSlM5d0ZEV2NGVXJybDdUN2RHTUtjbkR4ck9ia1poOU5RNnhkUGhNeDNSQ2JfYUR5RU5nMWMzOEh2T05sVlRya0lGYTRoN2JiaFVFT2ZOMkxybFRIbFQ3NFZRVUM1cUI4YmZxd05oUktQWjdBRGJOaUZKY0M0andsaDNJMFJzelgyUllCMWZOU1p2SlplRG8zRnRWSVFvQ3VYcVhJTA?oc=5",
-    "source": "Reuters",
-    "country": "Brazil",
-    "category": "Lifestyle",
-    "published_at": "2026-12-03T21:39:24+00:00"
   },
   {
     "id": "rss-9ed202fddfa9a530",
@@ -693,17 +682,6 @@
     "published_at": "2026-12-02T23:02:59+00:00"
   },
   {
-    "id": "rss-cf286f061af265f5",
-    "title": "Lula likely to keep Vieira as Brazil's foreign minister, sources say - Reuters",
-    "summary": "Lula likely to keep Vieira as Brazil's foreign minister, sources say Reuters",
-    "image_url": null,
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNME5najNhMmtEcEs2eVAtWGN1c3UwQkRENlNiTjZKcTAxbkpRSGt4UVUxc1lwcVlPZW9zOXo2T2kxZjg2MTVwa0NZY0FLV1pOcVBpZzhYc3R1dnRfOTBnbXZnWjlKakVESkRvekIwWlRWYVB1OGR5bFhCOXhaRU5ScHVmd1NTOHdUeHFrVEw3WU1WQ3lPanlJM21VR21IakFsaWs3VW5nMHpRTXVmNlJ4aQ?oc=5",
-    "source": "Reuters",
-    "country": "Brazil",
-    "category": "World News",
-    "published_at": "2026-12-02T22:46:23+00:00"
-  },
-  {
     "id": "rss-213054d4abb1fafa",
     "title": "Canada's chief trade negotiator to the US Janice Charette at Reuters NEXT New York - Reuters",
     "summary": "Canada's chief trade negotiator to the US Janice Charette at Reuters NEXT New York Reuters",
@@ -812,6 +790,17 @@
     "country": "Brazil",
     "category": "World News",
     "published_at": "2026-12-02T17:11:43+00:00"
+  },
+  {
+    "id": "rss-67a4cd419b883d9b",
+    "title": "EXCLUSIVE: MMG poised to sell Brazilian nickel mine equity stake as it seeks EU approval of Anglo American deal - Reuters",
+    "summary": "EXCLUSIVE: MMG poised to sell Brazilian nickel mine equity stake as it seeks EU approval of Anglo American deal Reuters",
+    "image_url": null,
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdWVrNmQ5aG1jNGYyQnhCaVRJQWRSZ3p4cjNVa2ZIN3NyOEVzaEVhemFYUDhwMXFJcWY1ODNNZHpIYUttZnktZnlGWXdaQzczVV9fVzNOYnVka0JzZXZuZ3hzRE9GN2U5RW5uZnltc3E0aWhGNndpdmJkNHBRNTAxM2Fvak9Ja1IyR1dLYkV2Rnhwbl9oN01WQ1pvRkY3OE1NZHlHSFhWSDI4U0pCWDlIdWFBS3RKQk1uaVMxYlhB?oc=5",
+    "source": "Reuters",
+    "country": "Brazil",
+    "category": "World News",
+    "published_at": "2026-12-02T16:39:26+00:00"
   },
   {
     "id": "rss-2073993aa2bb173a",
@@ -1010,17 +999,6 @@
     "country": "Australia",
     "category": "World News",
     "published_at": "2026-12-01T22:17:00+00:00"
-  },
-  {
-    "id": "rss-79d0e83820be9e88",
-    "title": "Fans from 94 nations buy 450,000 tickets for '27 Women’s World Cup in Brazil in early hours of sales - AP News",
-    "summary": "Fans from 94 nations buy 450,000 tickets for '27 Women’s World Cup in Brazil in early hours of sales AP News",
-    "image_url": null,
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNXJPbTdxenozT0s2NjZNY21idkVqbFEyUXFpT3RIRi1PeS1qZ1RGT3k1Qzdxa2JtRXdnRWtRaEcxbGlVWndyWENKbVRzLVdwbGFsTG9PbzlzeDBGZVdLdVFIbElNeXZtM2xPbTVTZk1MQXRSSmQ1VWVtc190cXRBNG96clRYSTE4NHRhdkNRd3hhXzVSZ2VhY2hXckM?oc=5",
-    "source": "Associated Press (AP)",
-    "country": "Brazil",
-    "category": "World News",
-    "published_at": "2026-12-01T22:13:00+00:00"
   },
   {
     "id": "rss-1aee4bfdea357874",
@@ -1342,17 +1320,6 @@
     "published_at": "2026-12-01T00:44:00+00:00"
   },
   {
-    "id": "rss-e6b01fcab7cce3ef",
-    "title": "Women’s World Cup Brazil 2027 tickets go on sale Tuesday - AP News",
-    "summary": "Women’s World Cup Brazil 2027 tickets go on sale Tuesday AP News",
-    "image_url": null,
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSGJseUUtaFdyRXdIa2p3NWlBNE5YRXkwMWgwbUQxblNJZ0cyZWRjOXU3ZDcxUHhFNlUtaWlPbzVUcEx4amhDX1o5Z0hhcWhSNmMtUG5EWjdjS3JJUGwzVzF4eTd6WFBNV1N4LWpiZUh2RGo2emZfNW4tQXkxY0hmcDBzRENFY1JiYUFrcUIzQktSU1BLeHc?oc=5",
-    "source": "Associated Press (AP)",
-    "country": "Brazil",
-    "category": "World News",
-    "published_at": "2026-12-01T00:43:00+00:00"
-  },
-  {
     "id": "rss-bc3cf1dac3b15243",
     "title": "Petrobras' logistics unit plans fuel terminal in Brazil's top farming state - Reuters",
     "summary": "Petrobras' logistics unit plans fuel terminal in Brazil's top farming state Reuters",
@@ -1670,17 +1637,6 @@
     "country": "Australia",
     "category": "World News",
     "published_at": "2026-11-29T22:27:00+00:00"
-  },
-  {
-    "id": "rss-609e5bec227101e8",
-    "title": "Brazil's Pinheiro Braathen wins giant slalom at Copper Mountain - Reuters",
-    "summary": "Brazil's Pinheiro Braathen wins giant slalom at Copper Mountain Reuters",
-    "image_url": null,
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObDczQjM0aW1zUkVDUE16dDFPYXZnaGdZdUJka2NMYXpJTS10Sldwa1hremVIRDdiQXJsNUZJU0hvWVRWY1FyTG9qYWZ2T0xNTjNlUUU2OWhsazZkRnlmcG8yVm5fWEt4c3FEalIxak1LRUFKTXg5VkY4MHprcERiRDd4QUp4VVk4NmdIQnIxbk5aYnB3dzVDVA?oc=5",
-    "source": "Reuters",
-    "country": "Brazil",
-    "category": "World News",
-    "published_at": "2026-11-29T21:35:43+00:00"
   },
   {
     "id": "rss-26d2a6db18cd7998",
