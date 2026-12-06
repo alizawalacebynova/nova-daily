@@ -8,7 +8,7 @@
     "source": "Reuters",
     "country": "Australia",
     "category": "World News",
-    "published_at": "2026-12-06T06:09:43+00:00"
+    "published_at": "2026-12-06T07:08:39+00:00"
   },
   {
     "id": "rss-4ff5ba964b8ac4c1",
@@ -75,6 +75,28 @@
     "country": "France",
     "category": "World News",
     "published_at": "2026-12-05T20:45:28+00:00"
+  },
+  {
+    "id": "rss-1e02935b4d6034e1",
+    "title": "Air Canada (AC.TO) | Stock Price & Latest News - Reuters",
+    "summary": "Air Canada (AC.TO) | Stock Price & Latest News Reuters",
+    "image_url": null,
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNbF8zV3pfcmpVM1ZISnhXSWdUNnp6VTFGZjBpZ0lMSTZ1VkQ2cnRScWJuYlBEQ0ZOV2l6WmZxaWpmRGczQnlVcmRyLU5LVklQTHBBT0ZjWUdtb0xa?oc=5",
+    "source": "Reuters",
+    "country": "Canada",
+    "category": "Business",
+    "published_at": "2026-12-05T20:32:12+00:00"
+  },
+  {
+    "id": "rss-f28b3ee2cac2a295",
+    "title": "Capital Group Intl Dev Equity Select ETF (Canada) (CAPN.TO) | Stock Price & Latest News - Reuters",
+    "summary": "Capital Group Intl Dev Equity Select ETF (Canada) (CAPN.TO) | Stock Price & Latest News Reuters",
+    "image_url": null,
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40Q2hQNTJmTGVNdksyQ2ExUXRCNzhpV1RRZE04emR3VEhzWUZNUm9Na0tpQWJpWVZtU3RZZ0JhNjRlUDVkT19Ka3JVTUZqVDh6ZExrMFlKZFR4Vy14Njlz?oc=5",
+    "source": "Reuters",
+    "country": "Canada",
+    "category": "Business",
+    "published_at": "2026-12-05T18:55:12+00:00"
   },
   {
     "id": "rss-c5b43fb106cf7522",
@@ -275,17 +297,6 @@
     "published_at": "2026-12-04T17:18:15+00:00"
   },
   {
-    "id": "rss-8c1dec91997970ae",
-    "title": "Australian supermarket Woolworths misled consumers over discounts, court finds - Reuters",
-    "summary": "Australian supermarket Woolworths misled consumers over discounts, court finds Reuters",
-    "image_url": null,
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRFpqRmxnRUVIY2NtdGp6S09kMWJvWWd1MkJaWmtDVU5DZlpCankyS0RfWEEwVndMdjktYkxKVlBiS2kzdXR0MzJUbzQyNk5YeGZPSlNVSE9zMEpyV3Q1c0E3eDhoT1lpNHpMUHU3WG1sQmFmTzFMTUk4RGMtZkIwbHpjdjRvM29OeVlGOWlOUTUwclpKTkdMYVFVbGw0dDlOSlR0T2YwcVRTZXhRWTY4QjZGU0VwMlphWVdkV3dpWEoxeGlCVEpyZkNB?oc=5",
-    "source": "Reuters",
-    "country": "Australia",
-    "category": "Business",
-    "published_at": "2026-12-04T16:40:35+00:00"
-  },
-  {
     "id": "rss-5e40554eb63f5a9a",
     "title": "British man inspired by TV serial killer Dexter jailed for gruesome murder - CNN",
     "summary": "British man inspired by TV serial killer Dexter jailed for gruesome murder CNN",
@@ -363,11 +374,11 @@
     "published_at": "2026-12-04T15:05:00+00:00"
   },
   {
-    "id": "rss-d5adcf29ed0609e1",
+    "id": "rss-3406d1ec14550ec7",
     "title": "Russia is amplifying a phone call Britain and France say never happened. Here’s why - CNN",
     "summary": "Russia is amplifying a phone call Britain and France say never happened. Here’s why CNN",
     "image_url": null,
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU0V1X2plVG5EdzRfbjdvb1IxUnJOVHpuNmVPUUxvTzV1Qkxzbm5mZl95OHg1NWJCOUloU0xjUVVhdEpsTFlzMkdxZE9IX3ExcnlrMFJVSDUxcFl4ajVNUWtSaW9PX1ZPUUhDREMyZGw1ZTBtbU1zeGdnYXNBdW01bDNtZUwwWkE1?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaWtYSjBReHN5bU9kWEZOc3VETFVwaktNMnVPbEQ0Slg2OWNzeFkwWGlIWll3RHg0dFNzM0VLNkZ1US1welBFcjgwWWNoUW9FQW9yUmRsZXdDeTA0S1BiSFJiYUczSDJlRElQNW56dlY1R2FRcGdMeWlDTF9xTXBWMDdMcVNmaGdmNTJWSEtB?oc=5",
     "source": "CNN",
     "country": "France",
     "category": "World News",
@@ -407,6 +418,17 @@
     "published_at": "2026-12-04T14:02:59+00:00"
   },
   {
+    "id": "rss-e69e31d6119efa69",
+    "title": "British home prices to barely rise in 2027, pinched by higher mortgage rates, cost of living - Reuters",
+    "summary": "British home prices to barely rise in 2027, pinched by higher mortgage rates, cost of living Reuters",
+    "image_url": null,
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeWZIRDNhTmEtQjVvNWd0VFhsSnZxejYwdDZvYVA2YUw1enpTOC1ITnFFZVE1OUlnUUdPX2RGOHFIRXFCclJmajlGQXBsN01hRXFla2lvMGNGVjQ0RmdnLVhndUpvd1pKS0lvQURVUlh3MHZMS0RHT05iakU1TjVRNUNuYTdYNGhoTTlGVHJuVFVVYXc4YUMydEFEdlFmVjBKMkFjSGZRU0RtQ0lZMTVkaWQtZDlseFl3MDFr?oc=5",
+    "source": "Reuters",
+    "country": "United Kingdom",
+    "category": "World News",
+    "published_at": "2026-12-04T13:47:43+00:00"
+  },
+  {
     "id": "rss-1b40feb2f25cd85e",
     "title": "California attorney general says he will no longer defend the death penalty - Reuters",
     "summary": "California attorney general says he will no longer defend the death penalty Reuters",
@@ -416,17 +438,6 @@
     "country": "United States",
     "category": "World News",
     "published_at": "2026-12-04T10:31:09+00:00"
-  },
-  {
-    "id": "rss-2073993aa2bb173a",
-    "title": "Canada taking Trump's threat of new tariffs seriously, negotiator says - Reuters",
-    "summary": "Canada taking Trump's threat of new tariffs seriously, negotiator says Reuters",
-    "image_url": null,
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTE1NTXA5SWczTWNnUTRfdGFkZ05zYWQ2bmtMTjlYTlQ4TUY5VHpsWk92blFacFFlN3hVQ0gwVXNnQTNlU2ROWFUycTNHbUJ5bjJnTHQ3R2ZyQUpKZmRIa2lDSmY4SDhmSmc1d19VMkFxeEw0ZXljRm5kd21teE1ZWG1OQlFDM1NwZDJ6QWRjOHc3WVZ1djN5Nm95TncwVHNHOEc2S2N4MDRrY1BsVndESnBvNHpiRzV0Zmc?oc=5",
-    "source": "Reuters",
-    "country": "Canada",
-    "category": "World News",
-    "published_at": "2026-12-04T10:14:41+00:00"
   },
   {
     "id": "rss-5462f0f139e91b3b",
@@ -471,6 +482,17 @@
     "country": "Canada",
     "category": "Celebrity",
     "published_at": "2026-12-04T01:01:00+00:00"
+  },
+  {
+    "id": "rss-8c1dec91997970ae",
+    "title": "Australian supermarket Woolworths misled consumers over discounts, court finds - Reuters",
+    "summary": "Australian supermarket Woolworths misled consumers over discounts, court finds Reuters",
+    "image_url": null,
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRFpqRmxnRUVIY2NtdGp6S09kMWJvWWd1MkJaWmtDVU5DZlpCankyS0RfWEEwVndMdjktYkxKVlBiS2kzdXR0MzJUbzQyNk5YeGZPSlNVSE9zMEpyV3Q1c0E3eDhoT1lpNHpMUHU3WG1sQmFmTzFMTUk4RGMtZkIwbHpjdjRvM29OeVlGOWlOUTUwclpKTkdMYVFVbGw0dDlOSlR0T2YwcVRTZXhRWTY4QjZGU0VwMlphWVdkV3dpWEoxeGlCVEpyZkNB?oc=5",
+    "source": "Reuters",
+    "country": "Australia",
+    "category": "Business",
+    "published_at": "2026-12-04T00:54:48+00:00"
   },
   {
     "id": "rss-e0918d2b5dd0f0f8",
@@ -944,6 +966,17 @@
     "country": "Brazil",
     "category": "World News",
     "published_at": "2026-12-02T16:39:26+00:00"
+  },
+  {
+    "id": "rss-2073993aa2bb173a",
+    "title": "Canada taking Trump's threat of new tariffs seriously, negotiator says - Reuters",
+    "summary": "Canada taking Trump's threat of new tariffs seriously, negotiator says Reuters",
+    "image_url": null,
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTE1NTXA5SWczTWNnUTRfdGFkZ05zYWQ2bmtMTjlYTlQ4TUY5VHpsWk92blFacFFlN3hVQ0gwVXNnQTNlU2ROWFUycTNHbUJ5bjJnTHQ3R2ZyQUpKZmRIa2lDSmY4SDhmSmc1d19VMkFxeEw0ZXljRm5kd21teE1ZWG1OQlFDM1NwZDJ6QWRjOHc3WVZ1djN5Nm95TncwVHNHOEc2S2N4MDRrY1BsVndESnBvNHpiRzV0Zmc?oc=5",
+    "source": "Reuters",
+    "country": "Canada",
+    "category": "World News",
+    "published_at": "2026-12-02T15:26:00+00:00"
   },
   {
     "id": "rss-2ef583deaf2602a0",
@@ -1758,17 +1791,6 @@
     "country": "New Zealand",
     "category": "World News",
     "published_at": "2026-11-30T00:20:00+00:00"
-  },
-  {
-    "id": "rss-26d2a6db18cd7998",
-    "title": "South Africa cry foul over late refereeing call after defeat by France - Reuters",
-    "summary": "South Africa cry foul over late refereeing call after defeat by France Reuters",
-    "image_url": null,
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPck80MTcyZUx6NXJLVE9FcGVWd3B2M0E5VVNQWlNJdU8xSHJvS0FEQ2c4bU01VWh1Y2RpYlFDZEEwZlhYdExvZmk3R09BM0s2YnV5NlN1Qm00R0dxblY5Y2VaWW91SEI1M2RkdThvdUNTM1VOR3h1Z0NocEVxUEpxVVp5YVlfdk1MMVlVRTRrbGM4QllSSzY2anFSQUVLcFcxbTFwZzFDTlY0eXhsQWRtQWw2VQ?oc=5",
-    "source": "Reuters",
-    "country": "France",
-    "category": "World News",
-    "published_at": "2026-11-29T21:25:43+00:00"
   },
   {
     "id": "rss-f71d013629732834",
