@@ -8,7 +8,29 @@
     "source": "Reuters",
     "country": "Mexico",
     "category": "World News",
-    "published_at": "2026-12-19T17:37:47+00:00"
+    "published_at": "2026-12-19T19:42:26+00:00"
+  },
+  {
+    "id": "rss-a285835927563b22",
+    "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush - Reuters",
+    "summary": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush Reuters",
+    "image_url": null,
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
+    "source": "Reuters",
+    "country": "France",
+    "category": "Crime",
+    "published_at": "2026-12-19T19:26:20+00:00"
+  },
+  {
+    "id": "rss-af5838dbb79b58b0",
+    "title": "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed - AP News",
+    "summary": "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed AP News",
+    "image_url": null,
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUYybFRJUzg0RTVVaTQ4QlpzRl9RTnRNejZYLUNjeDRoVTN2ZmRqUVFSTGNhODVFVlNpVWJyQ3RyUF9MbHVPalFpcHpsZkNhUkxPQkxrQzVTRl94cUpuYzhuSU4xYlp1dUtMQzk3U0tfNjlrWDBoMHlGazZSS1dpbHZCWUpDLTZ4VDlJUWdXRWdQdEVQTnBZ?oc=5",
+    "source": "Associated Press (AP)",
+    "country": "France",
+    "category": "Crime",
+    "published_at": "2026-12-19T18:34:00+00:00"
   },
   {
     "id": "rss-3e0b79aa493f1f6d",
@@ -20,28 +42,6 @@
     "country": "Mexico",
     "category": "World News",
     "published_at": "2026-12-19T17:18:00+00:00"
-  },
-  {
-    "id": "rss-a285835927563b22",
-    "title": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping - Reuters",
-    "summary": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping Reuters",
-    "image_url": null,
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
-    "source": "Reuters",
-    "country": "France",
-    "category": "World News",
-    "published_at": "2026-12-19T16:50:09+00:00"
-  },
-  {
-    "id": "rss-af5838dbb79b58b0",
-    "title": "France deploys 70,000 police and imposes restrictions on cost of living protests - AP News",
-    "summary": "France deploys 70,000 police and imposes restrictions on cost of living protests AP News",
-    "image_url": null,
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUYybFRJUzg0RTVVaTQ4QlpzRl9RTnRNejZYLUNjeDRoVTN2ZmRqUVFSTGNhODVFVlNpVWJyQ3RyUF9MbHVPalFpcHpsZkNhUkxPQkxrQzVTRl94cUpuYzhuSU4xYlp1dUtMQzk3U0tfNjlrWDBoMHlGazZSS1dpbHZCWUpDLTZ4VDlJUWdXRWdQdEVQTnBZ?oc=5",
-    "source": "Associated Press (AP)",
-    "country": "France",
-    "category": "Crime",
-    "published_at": "2026-12-19T15:52:00+00:00"
   },
   {
     "id": "rss-cb19bb06dd264cec",
@@ -209,15 +209,15 @@
     "published_at": "2026-12-18T15:53:21+00:00"
   },
   {
-    "id": "rss-bffd00f4f3a74746",
+    "id": "rss-13a9c92c627b17d7",
     "title": "CNN Postcards: Greetings from England, Greece, France, the US and Australia. - CNN",
     "summary": "CNN Postcards: Greetings from England, Greece, France, the US and Australia. CNN",
     "image_url": null,
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RRWdmb1dNNHRPVVZ4bzBYOXlSS0FKWHNVWHEweTVRczBRSVFhSHgzQWxaeTVHZ3NvWTdJQ1ZENGNwTHJZWlc2VGRzb0cwWjlxWUItQTVxVExGMjZaN2pCd1hWSXk2aEtTSGRZTHc3TUxsNzRwd29xZUxB?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR2FEZi1VY1dOaWlCQ1BjYXFHLU94aHdrSGRIUVRTM2FfY19ZaWd6bTIzTTNjN04xT0w1VzhSWjFvajlqdk5UMEkyMUJWYVdOemtmT2lSRVNwUmF4Z3JtejJIUnlTc1d3Vkh2QUt0cDBORnFzWHpkdVc3M1ZUcjc0Ug?oc=5",
     "source": "CNN",
     "country": "France",
     "category": "World News",
-    "published_at": "2026-12-18T15:22:15+00:00"
+    "published_at": "2026-12-18T15:02:53+00:00"
   },
   {
     "id": "rss-50b75992b730099e",
@@ -385,6 +385,17 @@
     "published_at": "2026-12-18T00:17:44+00:00"
   },
   {
+    "id": "rss-bcf6efb0fd6c237b",
+    "title": "Two air traffic controllers who left work before New York crash not fired, union says - Reuters",
+    "summary": "Two air traffic controllers who left work before New York crash not fired, union says Reuters",
+    "image_url": null,
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd0E5SmluVHNLNjRsdGNCZ2tMMkRTcGdPejNUWXMyM09OaGwzakc3MGxmWGpjeFZRYm4wdVZGdk9RdXRBenJTTXM4eTMtOC1yNWtlQVhJRmtIUWRWcHZDVDUySzFVdl9VUmowOU0zNHY3VDBtQkxYcExDdWk3anp4VGpWOER3WjBvWnF3QlptT1hKX3FhYTJiamY2VnhTQjdiZ3JZX0NsMjdMa1hxeDE0SGcyRWR3b1NmbTVrTnRoR2lzZw?oc=5",
+    "source": "Reuters",
+    "country": "United States",
+    "category": "World News",
+    "published_at": "2026-12-17T23:28:21+00:00"
+  },
+  {
     "id": "rss-5accc679a6c87fe1",
     "title": "Australia's Bondi inquiry says attack may not have been preventable - Reuters",
     "summary": "Australia's Bondi inquiry says attack may not have been preventable Reuters",
@@ -416,17 +427,6 @@
     "country": "Canada",
     "category": "World News",
     "published_at": "2026-12-17T22:31:58+00:00"
-  },
-  {
-    "id": "rss-11c8caa81128fae0",
-    "title": "Canada issues emergency checklist as it warns of AI-enabled cyberattacks - CNN",
-    "summary": "Canada issues emergency checklist as it warns of AI-enabled cyberattacks CNN",
-    "image_url": null,
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTTUzMEtmSFNzX3l1SXNLTlNxWld4dzU2YTRWeGo0ZWplRWpsbWtXTlkxWVFfenMxNUp4M1ZsZ0ZxVWxNMUYwM2ZWMldhaVRFbWJQT2p4b3BwdU1jSk05WWZGNmFlT3phMGlRdnBjSFRHVGh4MDZsMWljNmtIbE1iTU00d0JKSzY1dEd5ZVRkYVJQSjViZjZXZmJOOEItenZfN2U1RVhhRVZ4QQ?oc=5",
-    "source": "CNN",
-    "country": "Canada",
-    "category": "Technology",
-    "published_at": "2026-12-17T22:25:58+00:00"
   },
   {
     "id": "rss-b690466533acac9e",
@@ -559,6 +559,17 @@
     "country": "France",
     "category": "World News",
     "published_at": "2026-12-17T17:03:46+00:00"
+  },
+  {
+    "id": "rss-b072b08c7fa92ddc",
+    "title": "France to circulate final Lebanon resolution on Thursday to UN - Reuters",
+    "summary": "France to circulate final Lebanon resolution on Thursday to UN Reuters",
+    "image_url": null,
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZkoxZllnUktZVHNGWXBxMEJkUUZUVklkUG13RkxOcUw3NGFHNHdIU09MSjMxbl80RW9rS0Z6TG5XdVZHc2l4VzdxeGhwNlZnV1JKOURCem5JeC1VWlVWRDhGWUZDNUdQYnpTczNRTTJVTkFjZWpvUzBIVkNScDlBMEhmR2dDU3hxNnhzMzRYZjZBaDFyenlwbGFxT2tFeUdOQkJz?oc=5",
+    "source": "Reuters",
+    "country": "France",
+    "category": "World News",
+    "published_at": "2026-12-17T16:40:12+00:00"
   },
   {
     "id": "rss-a8a603aa1722e7dc",
@@ -979,28 +990,6 @@
     "published_at": "2026-12-16T19:39:28+00:00"
   },
   {
-    "id": "rss-e7cf164514bc1bc3",
-    "title": "AppLovin offers about $1.5 billion for French adtech firm Criteo - Reuters",
-    "summary": "AppLovin offers about $1.5 billion for French adtech firm Criteo Reuters",
-    "image_url": null,
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDhOdHUwUkFpbjRBTUlmUFRfdW5kUDRfV25zSldQWWZweDNDaGQ0SGhLNlZNMW1jSnV0SUdlTHdUTUlmeU1vMTM5eFRxRXNQbi1xTDlBUnIxbEJYSklYVjFwMmpLcjBHcjRpdmxBbWdVUTNiWUhvc0ktUDZCWmhiX2oxQ2VzQlp1MVNteEY0amVkNExPMW1ZZkYwUlhVZVNCR0NFX2dURWxyazJIUVlNQ2dZSzg?oc=5",
-    "source": "Reuters",
-    "country": "France",
-    "category": "World News",
-    "published_at": "2026-12-16T18:10:10+00:00"
-  },
-  {
-    "id": "rss-a5338f4bcfcbdc23",
-    "title": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts - Reuters",
-    "summary": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts Reuters",
-    "image_url": null,
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaHFTRkVGcXlLMzhYcGdUMXhwcTZnQW9lNWd2YXN3akMzR01kSmZ6WmFIVXBXMTBEbmQxR05UbmtXaHVUbzZUWE1jYzdkalJFcXBMQm05dVIxUzNvLWlSNURILVQ0b0ljTkRuMjM5RGExTTQ0MlliVmJGbXF0NUQxb0ltR0VfWEJ3TzBkdEJCSnJJdzh5YjdWa0N0OFE3WTJiRFFDbTdxNUhQOFd4Qzl0MFpHMnA4TEVmUGpWVzA4TG5rTzBsZnc?oc=5",
-    "source": "Reuters",
-    "country": "Canada",
-    "category": "World News",
-    "published_at": "2026-12-16T17:00:17+00:00"
-  },
-  {
     "id": "rss-79f08d791e7e39f6",
     "title": "France set for short-lived rebound as growth falters, INSEE says - Reuters",
     "summary": "France set for short-lived rebound as growth falters, INSEE says Reuters",
@@ -1054,6 +1043,17 @@
     "country": "Brazil",
     "category": "Crime",
     "published_at": "2026-12-16T14:37:00+00:00"
+  },
+  {
+    "id": "rss-a5338f4bcfcbdc23",
+    "title": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts - Reuters",
+    "summary": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts Reuters",
+    "image_url": null,
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaHFTRkVGcXlLMzhYcGdUMXhwcTZnQW9lNWd2YXN3akMzR01kSmZ6WmFIVXBXMTBEbmQxR05UbmtXaHVUbzZUWE1jYzdkalJFcXBMQm05dVIxUzNvLWlSNURILVQ0b0ljTkRuMjM5RGExTTQ0MlliVmJGbXF0NUQxb0ltR0VfWEJ3TzBkdEJCSnJJdzh5YjdWa0N0OFE3WTJiRFFDbTdxNUhQOFd4Qzl0MFpHMnA4TEVmUGpWVzA4TG5rTzBsZnc?oc=5",
+    "source": "Reuters",
+    "country": "Canada",
+    "category": "World News",
+    "published_at": "2026-12-16T11:04:00+00:00"
   },
   {
     "id": "rss-f59942ec892b7d57",
@@ -1450,17 +1450,6 @@
     "country": "Australia",
     "category": "World News",
     "published_at": "2026-12-15T11:06:00+00:00"
-  },
-  {
-    "id": "rss-c6e6e92498631c12",
-    "title": "Canadian home sales and prices fell in November, Canadian Real Estate Association says - Reuters",
-    "summary": "Canadian home sales and prices fell in November, Canadian Real Estate Association says Reuters",
-    "image_url": null,
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMDVVcnZFVXJEMUtHZEVwN0N3MElMemJIOEQxRXAyeTBlUlU0WGNfRGwwQzAzZnBaV25BS05yVm9IV01RUV9rcE5wdjkzc2pnOHhBdGpkbkpBS3lVSjNrd3pQbnBwSElVdll0eWI4X3R5MFFVSG5YZW9YOXhXZzhTbXpVTlJCZnVzaFBSN1pQaHdWeTNGRkdvM0N4NUxxRndWNmgwVzluRThoZENRUGhKTXRaZUVvekJYMFlDSkY2Ty0tMzFPc2p1dg?oc=5",
-    "source": "Reuters",
-    "country": "Canada",
-    "category": "World News",
-    "published_at": "2026-12-15T10:03:39+00:00"
   },
   {
     "id": "rss-9f7b85fe549d7df7",
@@ -1901,39 +1890,6 @@
     "country": "Canada",
     "category": "World News",
     "published_at": "2026-12-12T23:53:00+00:00"
-  },
-  {
-    "id": "rss-e83b5af5d661b127",
-    "title": "Catholic faithful converge on Mexico City to honor the Virgin of Guadalupe - AP News",
-    "summary": "Catholic faithful converge on Mexico City to honor the Virgin of Guadalupe AP News",
-    "image_url": null,
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPczVhRDVMekJWVGc0bEhlY1UtYURnb1pGWHl2SDh2YUpRUk8yMWpYekhKeUZRdWMzMjlRa2UzQmZBRGlJdlJxczZhc1c5WVZiWnZRX3d5MXJXb3dWVENCWmlQT0trY3dlZG5IdHN2VVJBVVZ1NXh2bmQyaHhxRXN3YTB2d24xeVoxM1NvZ1duTElQUlhYXzRGaFpMVnE0YzFf?oc=5",
-    "source": "Associated Press (AP)",
-    "country": "Mexico",
-    "category": "World News",
-    "published_at": "2026-12-12T19:55:00+00:00"
-  },
-  {
-    "id": "rss-b9ecf733a9f7275b",
-    "title": "Pilgrims from across Mexico flock to the Basilica of Guadalupe for annual feast - AP News",
-    "summary": "Pilgrims from across Mexico flock to the Basilica of Guadalupe for annual feast AP News",
-    "image_url": null,
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNalFWQUpIVHg2TllTN2NFX1E2N0NqRkhtUXB5bl9FTUdMTmZvTFE1VTM3Mlh1S0phVTl6Zk55LUNEZW1fRzFwS2p2U3FmSDgweEVwdk44QlNvTTFIWnphNU1GX012dnBkbjg3S0M3T0ZBVmJwOFBiNl9VdTZ6WWhrdEludXBUenNIVTNJUHVtOW9NSWhyOUlLbWRXeExJOXhpY29iaDFrbDl5elIyOEVNa3NDLWNMZTgtSEQ5VkduNWtDeWVwbGlxUFJaaXBERzdlNWhr?oc=5",
-    "source": "Associated Press (AP)",
-    "country": "Mexico",
-    "category": "World News",
-    "published_at": "2026-12-12T19:48:00+00:00"
-  },
-  {
-    "id": "rss-4cf6294c92dc51a9",
-    "title": "Mexico moves to freeze accounts of governors in corruption probe - Reuters",
-    "summary": "Mexico moves to freeze accounts of governors in corruption probe Reuters",
-    "image_url": null,
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcDBvOFMycXlzLTFFb1R6MlBPNW1jdnE3UUM2U3EtVFBSWjhhdW15a2ZGZm0wZ084VVdvUU1RTUpQRHFiNUJxWmxuei0yYUxjbWIxVjVZZ0V6WUtibVdreUkxVjAyWENCREJTY2xsR1FmMVlNTHhSQnFrV09Sdl9xaEZiYVNFV01wSlYwOWxMV3lyN3ZsYjhuSlNfTjJlN3VUdHNLTTI3VldDQQ?oc=5",
-    "source": "Reuters",
-    "country": "Mexico",
-    "category": "World News",
-    "published_at": "2026-12-12T19:18:09+00:00"
   },
   {
     "id": "rss-e673cfb24b808853",
